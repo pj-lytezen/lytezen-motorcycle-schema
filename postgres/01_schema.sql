@@ -2,8 +2,7 @@
 -- Engine: PostgreSQL 13+
 
 CREATE DATABASE lytezen_motorcycles;
--- Connect to it before running the rest of this script, e.g.:
--- \c lytezen_motorcycles
+\c lytezen_motorcycles
 
 -- ============================================================
 -- manufacturers
